@@ -6,6 +6,10 @@ filtering circuit for the Electronics Laboratory.
 
 ## Video Demonstration
 
+https://github.com/user-attachments/assets/570654d4-59da-41f2-9bbf-81723b6dcc88
+
+
+
 ## Hardware Implementation
 
 | Breadboard | Measured ECG Waveform |
