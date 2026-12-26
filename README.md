@@ -10,7 +10,7 @@ filtering circuit for the Electronics Laboratory.
 
 | Breadboard | Measured ECG Waveform |
 | :---: | :---: |
-| ![](breadboard.png) | ![](ecg_waveform.png) |
+| ![](breadboard.jpeg) | ![](ecg_waveform.jpeg) |
 
 ## Skills Applied
 
